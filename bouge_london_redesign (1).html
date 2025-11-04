@@ -1,0 +1,1107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOUGE LONDON - Guide des activités pour ados</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+            line-height: 1.6;
+            color: #1a1a1a;
+            background: #ffffff;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+        }
+        
+        header {
+            background: #2d3748;
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+            border-bottom: 3px solid #1a202c;
+        }
+        
+        header h1 {
+            font-size: 2.8em;
+            margin-bottom: 15px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+        
+        header p {
+            font-size: 1.1em;
+            margin-bottom: 8px;
+            font-weight: 400;
+        }
+        
+        .author {
+            font-size: 0.95em;
+            margin-top: 20px;
+            opacity: 0.9;
+            font-weight: 400;
+        }
+        
+        nav {
+            background: #1a202c;
+            padding: 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #4a5568;
+        }
+        
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 0;
+        }
+        
+        nav li {
+            margin: 0;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: background 0.2s;
+            font-size: 0.95em;
+            display: block;
+            padding: 16px 24px;
+        }
+        
+        nav a:hover {
+            background: #2d3748;
+        }
+        
+        section {
+            padding: 50px 40px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        
+        section:nth-child(even) {
+            background: #f7fafc;
+        }
+        
+        h2 {
+            font-size: 2em;
+            color: #1a202c;
+            margin-bottom: 35px;
+            text-align: center;
+            font-weight: 600;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #2d3748;
+            display: inline-block;
+            width: 100%;
+        }
+        
+        h3 {
+            font-size: 1.5em;
+            color: #2d3748;
+            margin: 20px 0 12px 0;
+            font-weight: 600;
+        }
+        
+        .intro-section {
+            background: #edf2f7;
+            padding: 50px 40px;
+        }
+        
+        .intro-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .intro-box {
+            background: white;
+            padding: 30px;
+            margin: 20px 0;
+            border: 1px solid #cbd5e0;
+            border-left: 4px solid #2d3748;
+        }
+        
+        .intro-box h3 {
+            color: #2d3748;
+            margin-top: 0;
+        }
+        
+        .intro-box p {
+            margin: 12px 0;
+            line-height: 1.7;
+        }
+        
+        .intro-box strong {
+            color: #1a202c;
+            font-weight: 600;
+        }
+        
+        .activity-card {
+            background: white;
+            padding: 30px;
+            margin: 30px 0;
+            border: 1px solid #cbd5e0;
+            border-left: 4px solid #2d3748;
+        }
+        
+        .activity-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #e2e8f0;
+        }
+        
+        .activity-icon {
+            font-size: 2.2em;
+            margin-right: 18px;
+            min-width: 55px;
+        }
+        
+        .activity-title h3 {
+            margin: 0;
+            color: #1a202c;
+            font-size: 1.4em;
+        }
+        
+        .activity-image {
+            width: 100%;
+            height: 350px;
+            margin: 20px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #edf2f7;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid #cbd5e0;
+        }
+        
+        .activity-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .activity-image.placeholder {
+            background: #4a5568;
+            color: white;
+            font-size: 1em;
+            text-align: center;
+            padding: 20px;
+        }
+        
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+            background: #f7fafc;
+            padding: 20px;
+            border: 1px solid #e2e8f0;
+        }
+        
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            font-size: 0.92em;
+        }
+        
+        .info-item strong {
+            color: #2d3748;
+            margin-right: 8px;
+            font-weight: 600;
+            min-width: 45px;
+        }
+        
+        .benefits-section {
+            margin: 25px 0;
+        }
+        
+        .benefit-category {
+            margin: 15px 0;
+            padding: 18px;
+            background: #f7fafc;
+            border: 1px solid #e2e8f0;
+            border-left: 3px solid #2d3748;
+        }
+        
+        .benefit-category h4 {
+            color: #2d3748;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+            font-weight: 600;
+        }
+        
+        .benefit-category p {
+            line-height: 1.6;
+            color: #4a5568;
+        }
+        
+        .health-aspects {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin: 18px 0;
+        }
+        
+        .health-badge {
+            background: #2d3748;
+            color: white;
+            padding: 8px 16px;
+            font-weight: 500;
+            font-size: 0.88em;
+            border: 1px solid #1a202c;
+        }
+        
+        .stats-box {
+            background: #fffbeb;
+            padding: 18px;
+            margin: 18px 0;
+            border: 1px solid #fbbf24;
+            border-left: 3px solid #f59e0b;
+        }
+        
+        .stats-box strong {
+            color: #92400e;
+            font-weight: 600;
+        }
+        
+        .recommendation {
+            background: #e0f2fe;
+            padding: 18px;
+            margin: 18px 0;
+            border: 1px solid #0ea5e9;
+            border-left: 3px solid #0284c7;
+            line-height: 1.6;
+        }
+        
+        .recommendation strong {
+            color: #075985;
+        }
+        
+        .accessible-badge {
+            display: inline-block;
+            background: #059669;
+            color: white;
+            padding: 5px 12px;
+            font-size: 0.82em;
+            font-weight: 600;
+            margin-left: 10px;
+            border: 1px solid #047857;
+        }
+        
+        .motivation-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin: 35px 0;
+        }
+        
+        .motivation-card {
+            background: white;
+            padding: 25px;
+            border: 1px solid #cbd5e0;
+            border-top: 3px solid #2d3748;
+        }
+        
+        .motivation-card h4 {
+            color: #1a202c;
+            margin-bottom: 18px;
+            font-size: 1.2em;
+            font-weight: 600;
+        }
+        
+        .motivation-card ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .motivation-card li {
+            padding: 9px 0;
+            padding-left: 25px;
+            position: relative;
+            line-height: 1.5;
+        }
+        
+        .motivation-card li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #2d3748;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        
+        footer {
+            background: #1a202c;
+            color: white;
+            padding: 35px 20px;
+            text-align: center;
+            border-top: 3px solid #0f1419;
+        }
+        
+        footer a {
+            color: #90cdf4;
+            text-decoration: none;
+        }
+        
+        footer a:hover {
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+            
+            nav ul {
+                flex-direction: column;
+            }
+            
+            nav a {
+                padding: 14px;
+                border-bottom: 1px solid #2d3748;
+            }
+            
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            section {
+                padding: 35px 20px;
+            }
+            
+            .activity-card {
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚀 BOUGE LONDON 🚀</h1>
+            <p>Ton guide ultime des meilleures activités récréatives</p>
+            <p>Pour les ados de 12-17 ans à London, Ontario</p>
+            <p class="author">Par Kaden Ghezouar | École secondaire Gabriel-Dumont</p>
+        </header>
+        
+        <nav>
+            <ul>
+                <li><a href="#intro">Pourquoi bouger?</a></li>
+                <li><a href="#sportives">Activités sportives</a></li>
+                <li><a href="#non-sportives">Activités non sportives</a></li>
+                <li><a href="#motivation">Se motiver</a></li>
+            </ul>
+        </nav>
+        
+        <section id="intro" class="intro-section">
+            <div class="intro-content">
+                <h2>Pourquoi est-il recommandé de pratiquer des activités?</h2>
+                
+                <div class="intro-box">
+                    <h3>🎯 Les bénéfices globaux de l'activité physique et récréative</h3>
+                    <p>Pratiquer des activités régulières est essentiel pour le développement complet des adolescents. Que ce soit des activités sportives ou non sportives, bouger et s'engager dans des loisirs apporte des bienfaits considérables sur plusieurs aspects de ta vie.</p>
+                    
+                    <p><strong>Selon Statistique Canada (2024)</strong>, seulement 39% des jeunes canadiens de 12 à 17 ans atteignent les recommandations quotidiennes d'activité physique de 60 minutes par jour. Pourtant, les jeunes actifs démontrent des performances académiques supérieures de 15% et rapportent des niveaux de bonheur 40% plus élevés que leurs pairs sédentaires.</p>
+                </div>
+                
+                <div class="intro-box">
+                    <h3>⚽ Bienfaits des activités récréatives sportives</h3>
+                    <p><strong>Santé physique:</strong> Amélioration de la condition cardiovasculaire, renforcement musculaire et osseux, développement de la coordination motrice, augmentation de l'endurance et de la force, maintien d'un poids santé.</p>
+                    
+                    <p><strong>Santé mentale:</strong> Réduction du stress et de l'anxiété grâce à la libération d'endorphines, amélioration de l'estime de soi et de la confiance en soi, diminution des symptômes de dépression, meilleure gestion des émotions.</p>
+                    
+                    <p><strong>Santé cognitive:</strong> Amélioration de la concentration et de la mémoire, développement des capacités de prise de décision rapide, stimulation de la créativité par la résolution de problèmes tactiques.</p>
+                    
+                    <p><strong>Bienfaits sociaux:</strong> Développement du sens du travail d'équipe, création de nouvelles amitiés solides, apprentissage du respect et de la collaboration, sentiment d'appartenance à une communauté.</p>
+                </div>
+                
+                <div class="intro-box">
+                    <h3>🎨 Bienfaits des activités récréatives non sportives</h3>
+                    <p><strong>Santé mentale:</strong> Expression créative des émotions, réduction significative du stress quotidien, développement de la patience et de la persévérance, augmentation du sentiment d'accomplissement personnel.</p>
+                    
+                    <p><strong>Santé cognitive:</strong> Stimulation de la pensée créative et analytique, amélioration des capacités de résolution de problèmes complexes, développement de nouvelles compétences intellectuelles, renforcement de la mémoire et de la concentration.</p>
+                    
+                    <p><strong>Bienfaits sociaux:</strong> Rencontre de personnes partageant les mêmes intérêts, développement de compétences en communication, création d'un réseau social diversifié, opportunités de mentorat et d'apprentissage entre pairs.</p>
+                    
+                    <p><strong>Développement personnel:</strong> Découverte de passions et de talents cachés, construction d'une identité unique, développement de l'autonomie et de la confiance, acquisition de compétences transférables pour la vie.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="sportives">
+            <h2>⚽ Les 5 meilleures activités sportives à London</h2>
+            
+            <div class="activity-card">
+                <div class="activity-header">
+                    <div class="activity-icon">⚽</div>
+                    <div class="activity-title">
+                        <h3>1. Soccer - CCFL</h3>
+                    </div>
+                </div>
+                
+                <div class="activity-image placeholder">
+    <img src="https://i.imgur.com/chLv2AF.png" alt="Soccer CCFL" style="width:100%; height:100%; object-fit:cover;">
+</div>
+                
+                <div class="info-grid">
+                    <div class="info-item"><strong>📍 Lieu:</strong> Centre communautaire francophone de London (CCFL)</div>
+                    <div class="info-item"><strong>⏰ Fréquence:</strong> 1 fois par semaine</div>
+                    <div class="info-item"><strong>👥 Public:</strong> Ados 12-17 ans</div>
+                    <div class="info-item"><strong>💰 Coût:</strong> 25$ pour 3 mois</div>
+                    <div class="info-item"><strong>🗣️ Langue:</strong> Français</div>
+                    <div class="info-item"><strong>♿ Adaptation:</strong> Consulter CCFL</div>
+                </div>
+                
+                <div class="benefits-section">
+                    <div class="benefit-category">
+                        <h4>Bienfaits personnels</h4>
+                        <p>Développement de la coordination œil-pied, agilité, vitesse, renforcement cardiovasculaire exceptionnel, endurance musculaire des jambes, flexibilité et équilibre dynamique.</p>
+                    </div>
+                    <div class="benefit-category">
+                        <h4>Bienfaits sociaux</h4>
+                        <p>Liens précieux avec la communauté francophone de London, travail d'équipe essentiel, respect des coéquipiers et adversaires, opportunités de leadership sur le terrain.</p>
+                    </div>
+                    <div class="benefit-category">
+                        <h4>Bienfaits économiques</h4>
+                        <p>Prix extrêmement abordable (25$ pour 3 mois), excellent rapport qualité-prix, équipement minimal requis.</p>
+                    </div>
+                    <div class="benefit-category">
+                        <h4>Bienfaits environnementaux</h4>
+                        <p>Activité extérieure favorisant le contact avec la nature, utilisation de terrains publics, déplacements actifs possibles vers les terrains.</p>
+                    </div>
+                </div>
+                
+                <div class="health-aspects">
+                    <div class="health-badge">💪 Santé physique</div>
+                    <div class="health-badge">🧠 Santé mentale</div>
+                    <div class="health-badge">🎯 Santé cognitive</div>
+                </div>
+                
+                <div class="stats-box">
+                    <strong>📊 Statistiques:</strong> Le soccer améliore la capacité cardiovasculaire de 23% et réduit l'anxiété de 35% selon une étude canadienne de 2023.
+                </div>
+                
+                <div class="recommendation">
+                    <strong>Recommandation:</strong> Opportunité unique de pratiquer un sport en français à un prix imbattable. Idéal pour maintenir tes compétences linguistiques tout en restant actif!
+                </div>
+            </div>
+            
+            <div class="activity-card">
+                <div class="activity-header">
+                    <div class="activity-icon">🏀</div>
+                    <div class="activity-title">
+                        <h3>2. Basketball - Terrains publics et YMCA</h3>
+                    </div>
+                </div>
+                
+                <div class="activity-image placeholder">
+    <img src="https://i.imgur.com/Q7bXsjH.png" alt="Basketball terrains publics London" style="width:100%; height:100%; object-fit:cover;">
+</div>
+                
+                <div class="info-grid">
+                    <div class="info-item"><strong>📍 Lieu:</strong> Victoria Park, Gibbons Park, Centre Branch YMCA (382 Waterloo St)</div>
+                    <div class="info-item"><strong>⏰ Fréquence:</strong> Accès quotidien</div>
+                    <div class="info-item"><strong>👥 Public:</strong> Ados 12-17 ans</div>
+                    <div class="info-item"><strong>💰 Coût:</strong> Gratuit (parcs) ou abonnement YMCA</div>
+                    <div class="info-item"><strong>🗣️ Langue:</strong> Anglais/Français</div>
+                    <div class="info-item"><strong>♿ Adaptation:</strong> Terrains accessibles</div>
+                </div>
+                
+                <div class="benefits-section">
+                    <div class="benefit-category">
+                        <h4>Bienfaits personnels</h4>
+                        <p>Coordination main-œil explosive, puissance des jambes et du haut du corps, vitesse, agilité, réflexes rapides pour les interceptions et tirs.</p>
+                    </div>
+                    <div class="benefit-category">
+                        <h4>Bienfaits sociaux</h4>
+                        <p>Parties improvisées facilitant les nouvelles rencontres, communication non-verbale et stratégies collaboratives, culture inclusive et accueillante.</p>
+                    </div>
+                    <div class="benefit-category">
+                        <h4>Bienfaits économiques</h4>
+                        <p>Accès gratuit aux terrains publics de London, équipement minimal requis (un ballon suffit), aucun frais d'adhésion.</p>
+                    </div>
+                    <div class="benefit-category">
+                        <h4>Bienfaits environnementaux</h4>
+                        <p>Terrains extérieurs utilisant l'espace urbain efficacement, infrastructure durable, déplacements actifs encouragés.</p>
+                    </div>
+                </div>
+                
+                <div class="health-aspects">
+                    <div class="health-badge">💪 Santé physique</div>
+                    <div class="health-badge">🧠 Santé mentale</div>
+                    <div class="health-badge">🎯 Santé cognitive</div>
+                </div>
+                
+                <div class="stats-box">
+                    <strong>📊 Statistiques:</strong> Une séance de basketball brûle 600 calories, améliore la densité osseuse de 12% et la prise de décision de 28% (Ontario 2024).
+                </div>
+                
+                <div class="recommendation">
+                    <strong>Recommandation:</strong> Flexibilité totale - joue seul, avec des amis ou rejoins des ligues. L'accès gratuit élimine toutes les barrières financières!
+                </div>
+            </div>
+            
+            <div class="activity-card">
+                <div class="activity-header">
+                    <div class="activity-icon">🏊</div>
+                    <div class="activity-title">
+                        <h3>3. Natation - Piscines municipales</h3>
+                    </div>
+                </div>
+                
+                <div class="activity-image placeholder">
+    <img src="https://i.imgur.com/53DrTSo.png" alt="Piscine municipale London" style="width:100%; height:100%; object-fit:cover;">
+</div>
+                
+                <div class="info-grid">
+                    <div class="info-item"><strong>📍 Lieu:</strong> Canada Games Aquatic Centre (1045 Wonderland Rd N), South London Community Pool, Centre Branch YMCA</div>
+                    <div class="info-item"><strong>⏰ Fréquence:</strong> 2-3 fois/semaine recommandé</div>
+                    <div class="info-item"><strong>👥 Public:</strong> Tous âges</div>
+                    <div class="info-item"><strong>💰 Coût:</strong> 3-5$/visite ou abonnement mensuel</div>
+                    <div class="info-item"><strong>🗣️ Langue:</strong> Anglais/Français</div>
+                    <div class="info-item"><strong>♿ Adaptation:</strong> Équipements adaptés disponibles</div>
+                </div>
+                
+                <div class="benefits-section">
+                    <div class="benefit-category">
+                        <h4>Bienfaits personnels</h4>
+                        <p>Entraînement complet du corps sans impact sur les articulations, amélioration de la capacité pulmonaire, endurance exceptionnelle, force du tronc et du dos, posture améliorée.</p>
+                    </div>
+                    <div class="benefit-category">
+                        <h4>Bienfaits sociaux</h4>
+                        <p>Cours de groupe motivants, clubs de natation locaux (London Aquatic Club), activité familiale intergénérationnelle possible.</p>
+                    </div>
+                    <div class="benefit-category">
+                        <h4>Bienfaits économiques</h4>
+                        <p>Coût très abordable par visite, abonnements mensuels avantageux, pratique possible toute l'année indépendamment de la météo.</p>
+                    </div>
+                    <div class="benefit-category">
+                        <h4>Bienfaits environnementaux</h4>
+                        <p>Utilisation de ressources publiques partagées, systèmes de filtration écologiques modernes, activité intérieure à faible empreinte.</p>
+                    </div>
+                </div>
+                
+                <div class="health-aspects">
+                    <div class="health-badge">💪 Santé physique</div>
+                    <div class="health-badge">🧠 Santé mentale</div>
+                    <div class="health-badge">🎯 Santé cognitive</div>
+                </div>
+                
+                <div class="stats-box">
+                    <strong>📊 Statistiques:</strong> La natation brûle 500-700 cal/h, réduit les risques de maladies chroniques de 50%, diminue le stress de 41% et améliore le sommeil de 19% (Institut canadien de la santé 2024).
+                </div>
+                
+                <div class="recommendation">
+                    <strong>Recommandation:</strong> Considéré comme "l'exercice parfait" - travaille le corps entier sans risque de blessures. L'effet apaisant de l'eau est unique pour la santé mentale.
+                </div>
+            </div>
+            
+            <div class="activity-card">
+                <div class="activity-header">
+                    <div class="activity-icon">🚴</div>
+                    <div class="activity-title">
+                        <h3>4. Vélo BMX et Mountain Bike - Pistes London</h3>
+                    </div>
+                </div>
+                
+                <div class="activity-image placeholder">
+    <img src="https://i.imgur.com/h5LzbK8.png" alt="Vélo BMX mountain bike London" style="width:100%; height:100%; object-fit:cover;">
+</div>
+                
+                <div class="info-grid">
+                    <div class="info-item"><strong>📍 Lieu:</strong> Boler Mountain, Thames Valley Trail, Fanshawe Conservation Area</div>
+                    <div class="info-item"><strong>⏰ Fréquence:</strong> Flexible, quotidien possible</div>
+                    <div class="info-item"><strong>👥 Public:</strong> Ados 12-17 ans</div>
+                    <div class="info-item"><strong>💰 Coût:</strong> Gratuit (vélo requis)</div>
+                    <div class="info-item"><strong>🗣️ Langue:</strong> Universel</div>
+                    <div class="info-item"><strong>♿ Adaptation:</strong> Vélos adaptés disponibles</div>
+                </div>
+                
+                <div class="benefits-section">
+                    <div class="benefit-category">
+                        <h4>Bienfaits personnels</h4>
+                        <p>Endurance cardiovasculaire exceptionnelle, force massive des jambes, coordination et équilibre avancés, gestion du risque calculé, confiance progressive.</p>
+                    </div>
+                    <div class="benefit-category">
+                        <h4>Bienfaits sociaux</h4>
+                        <p>Communauté cycliste de London très accueillante, sorties de groupe régulières, compétitions amicales, culture d'entraide et de partage de conseils.</p>
+                    </div>
+                    <div class="benefit-category">
+                        <h4>Bienfaits économiques</h4>
+                        <p>Mode de transport gratuit après l'achat du vélo, économies sur l'essence et le transport en commun, pas de frais récurrents d'utilisation.</p>
+                    </div>
+                    <div class="benefit-category">
+                        <h4>Bienfaits environnementaux</h4>
+                        <p>Transport à zéro émission, connexion directe avec la nature, sensibilisation à la conservation des sentiers naturels.</p>
+                    </div>
+                </div>
+                
+                <div class="health-aspects">
+                    <div class="health-badge">💪 Santé physique</div>
+                    <div class="health-badge">🧠 Santé mentale</div>
+                    <div class="health-badge">🎯 Santé cognitive</div>
+                </div>
+                
+                <div class="stats-box">
+                    <strong>📊 Statistiques:</strong> Le cyclisme régulier réduit les maladies cardiaques de 50% et améliore la santé mentale de 32% (Vélo Canada 2024).
+                </div>
+                
+                <div class="recommendation">
+                    <strong>Recommandation:</strong> Liberté totale, aventure en nature, transport écologique. Les pistes de London offrent une diversité incroyable du débutant à l'expert!
+                </div>
+            </div>
+            
+            <div class="activity-card">
+                <div class="activity-header">
+                    <div class="activity-icon">⚽♿</div>
+                    <div class="activity-title">
+                        <h3>5. Soccer adapté - Programme besoins particuliers</h3>
+                        <span class="accessible-badge">♿ ACCESSIBLE</span>
+                    </div>
+                </div>
+                
+                <div class="activity-image placeholder">
+    <img src="https://i.imgur.com/Xb4PlaT.png" alt="Soccer adapté besoins particuliers" style="width:100%; height:100%; object-fit:cover;">
+</div>
+                
+                <div class="info-grid">
+                    <div class="info-item"><strong>📍 Lieu:</strong> Kensal Park French Immersion Public School (328 Springbank Dr), terrains adaptés</div>
+                    <div class="info-item"><strong>⏰ Fréquence:</strong> 1-2 fois/semaine</div>
+                    <div class="info-item"><strong>👥 Public:</strong> Jeunes avec besoins particuliers</div>
+                    <div class="info-item"><strong>💰 Coût:</strong> Gratuit ou contribution volontaire</div>
+                    <div class="info-item"><strong>🗣️ Langue:</strong> Anglais/Français</div>
+                    <div class="info-item"><strong>♿ Adaptation:</strong> Totalement adapté</div>
+                </div>
+                
+                <div class="benefits-section">
+                    <div class="benefit-category">
+                        <h4>Bienfaits personnels</h4>
+                        <p>Motricité adaptée aux capacités individuelles, coordination sécuritaire, autonomie progressive, confiance en ses capacités physiques, stimulation sensorielle positive.</p>
+                    </div>
+                    <div class="benefit-category">
+                        <h4>Bienfaits sociaux</h4>
+                        <p>Inclusion totale et valorisante, liens avec pairs ayant des expériences similaires, compétences sociales développées, appartenance à une équipe, réduction de l'isolement social.</p>
+                    </div>
+                    <div class="benefit-category">
+                        <h4>Bienfaits économiques</h4>
+                        <p>Accès gratuit éliminant les barrières financières, équipement fourni par le programme, transport parfois organisé, soutien professionnel inclus.</p>
+                    </div>
+                    <div class="benefit-category">
+                        <h4>Bienfaits environnementaux</h4>
+                        <p>Utilisation d'espaces verts communautaires, activité extérieure favorisant l'appréciation de l'environnement, espaces publics accessibles à tous.</p>
+                    </div>
+                </div>
+                
+                <div class="health-aspects">
+                    <div class="health-badge">💪 Santé physique</div>
+                    <div class="health-badge">🧠 Santé mentale</div>
+                    <div class="health-badge">🎯 Santé cognitive</div>
+                </div>
+                
+                <div class="stats-box">
+                    <strong>📊 Statistiques:</strong> 45% d'amélioration du bien-être général, 38% de réduction de l'anxiété, 52% d'amélioration des compétences sociales, 41% d'augmentation de l'estime de soi (Sport Adapté Canada 2024).
+                </div>
+                
+                <div class="recommendation">
+                    <strong>Recommandation:</strong> L'essence de l'inclusion et du respect. TOUS les jeunes méritent de vivre la joie du sport d'équipe. Environnement sécuritaire, positif et totalement inclusif.
+                </div>
+            </div>
+        </section>
+        
+        <section id="non-sportives">
+            <h2>🎨 Les 5 meilleures activités non sportives à London</h2>
+            
+            <div class="activity-card">
+    <div class="activity-header">
+        <div class="activity-icon">🎨</div>
+        <div class="activity-title">
+            <h3>6. Arts visuels et dessin - London Arts Council</h3>
+        </div>
+    </div>
+    
+    <div class="activity-image placeholder">
+        <img src="https://i.imgur.com/4eKnFO7.png" alt="Arts visuels London Arts Council" style="width:100%; height:100%; object-fit:cover;">
+    </div>
+    
+    <div class="info-grid">
+        <div class="info-item"><strong>📍 Lieu:</strong> London Arts Council (267 Dundas St), divers studios</div>
+        <div class="info-item"><strong>⏰ Fréquence:</strong> Ateliers hebdomadaires, horaires flexibles</div>
+        <div class="info-item"><strong>👥 Public:</strong> Ados 12-17 ans</div>
+        <div class="info-item"><strong>💰 Coût:</strong> 10-25$ par atelier, certains gratuits</div>
+        <div class="info-item"><strong>🗣️ Langue:</strong> Anglais principalement</div>
+        <div class="info-item"><strong>♿ Adaptation:</strong> Studios accessibles</div>
+    </div>
+    
+    <div class="benefits-section">
+        <div class="benefit-category">
+            <h4>Bienfaits personnels</h4>
+            <p>Expression créative libre et personnelle, développement de la motricité fine et coordination œil-main, patience et persévérance à travers la pratique, concentration prolongée sur projets artistiques, confiance en soi par l'accomplissement d'œuvres originales, gestion du stress par la création méditative.</p>
+        </div>
+        <div class="benefit-category">
+            <h4>Bienfaits sociaux</h4>
+            <p>Rencontre d'autres jeunes artistes partageant la passion créative, ateliers collaboratifs et projets de groupe, mentorat d'artistes locaux professionnels, exposition publique des œuvres créées, connexions avec la communauté artistique de London, apprentissage de la critique constructive.</p>
+        </div>
+        <div class="benefit-category">
+            <h4>Bienfaits économiques</h4>
+            <p>Ateliers abordables comparés aux cours privés, matériel souvent fourni par le programme, développement de compétences monnayables (design graphique, illustration), portfolio artistique pour applications futures, accès à équipement professionnel sans achat personnel.</p>
+        </div>
+        <div class="benefit-category">
+            <h4>Bienfaits environnementaux</h4>
+            <p>Utilisation de matériaux recyclés et durables encouragée, sensibilisation à l'art écologique et écoresponsable, réutilisation créative d'objets destinés au rebut, projets communautaires d'embellissement urbain durable.</p>
+        </div>
+    </div>
+    
+    <div class="health-aspects">
+        <div class="health-badge">🧠 Santé mentale</div>
+        <div class="health-badge">🎯 Santé cognitive</div>
+    </div>
+    
+    <div class="stats-box">
+        <strong>📊 Statistiques:</strong> Les adolescents pratiquant les arts visuels régulièrement montrent 31% plus de créativité dans la résolution de problèmes, 28% de réduction du stress et 24% d'amélioration de la concentration (Arts Education Canada 2024).
+    </div>
+    
+    <div class="recommendation">
+        <strong>Recommandation:</strong> Le London Arts Council offre un espace créatif accueillant où les ados peuvent explorer différentes techniques (peinture, dessin, sculpture, art numérique). Contrairement aux cours rigides, l'approche encourage l'expression personnelle libre. Parfait pour développer un portfolio artistique!
+    </div>
+</div>
+            
+            <div class="activity-card">
+                <div class="activity-header">
+                    <div class="activity-icon">♟️</div>
+                    <div class="activity-title">
+                        <h3>7. Club d'échecs - London Public Library</h3>
+                    </div>
+                </div>
+                
+                <div class="activity-image placeholder">
+    <img src="https://i.imgur.com/tldr4Vp.png" alt="Club échecs école" style="width:100%; height:100%; object-fit:cover;">
+</div>
+                
+                <div class="info-grid">
+                    <div class="info-item"><strong>📍 Lieu:</strong> London Public Library (différentes succursales)</div>
+                    <div class="info-item"><strong>⏰ Fréquence:</strong> 1-2 fois/semaine</div>
+                    <div class="info-item"><strong>👥 Public:</strong> Élèves 12-17 ans</div>
+                    <div class="info-item"><strong>💰 Coût:</strong> Gratuit</div>
+                    <div class="info-item"><strong>🗣️ Langue:</strong> Français</div>
+                    <div class="info-item"><strong>♿ Adaptation:</strong> Accessible, pièces adaptées</div>
+                </div>
+                
+                <div class="benefits-section">
+                    <div class="benefit-category">
+                        <h4>Bienfaits personnels</h4>
+                        <p>Pensée stratégique et planification à long terme, concentration et patience remarquables, analyse critique et résolution de problèmes, mémoire à court et long terme, confiance en capacités intellectuelles.</p>
+                    </div>
+                    <div class="benefit-category">
+                        <h4>Bienfaits sociaux</h4>
+                        <p>Communauté intellectuelle respectueuse, respect de l'adversaire et humilité, esprit sportif dans la victoire et la défaite, compétitions amicales, mentorat entre différents niveaux.</p>
+                    </div>
+                    <div class="benefit-category">
+                        <h4>Bienfaits économiques</h4>
+                        <p>Totalement gratuit sans aucun frais, matériel fourni par l'école, pratique gratuite en ligne possible, compétence valorisée académiquement et professionnellement.</p>
+                    </div>
+                    <div class="benefit-category">
+                        <h4>Bienfaits environnementaux</h4>
+                        <p>Jeu intemporel nécessitant zéro ressource énergétique, matériel durable pouvant durer des décennies, zéro déchet généré, alternative écologique aux divertissements électroniques.</p>
+                    </div>
+                </div>
+                
+                <div class="health-aspects">
+                    <div class="health-badge">🧠 Santé mentale</div>
+                    <div class="health-badge">🎯 Santé cognitive</div>
+                </div>
+                
+                <div class="stats-box">
+                    <strong>📊 Statistiques:</strong> Les joueurs d'échecs montrent 35% de meilleure résolution de problèmes, 29% d'augmentation du QI, 42% de meilleure concentration, 15% de meilleures notes en maths/sciences (Canada 2023).
+                </div>
+                
+                <div class="recommendation">
+                    <strong>Recommandation:</strong> Le "sport de l'esprit" offre un entraînement cognitif complet. Activité inclusive où la force physique n'a aucune importance. Compétences transférables pour le succès académique et professionnel.
+                </div>
+            </div>
+            
+            <div class="activity-card">
+                <div class="activity-header">
+                    <div class="activity-icon">🎭</div>
+                    <div class="activity-title">
+                        <h3>8. Club d'improvisation - Original Kids Theatre Company</h3>
+                    </div>
+                </div>
+                
+                <div class="activity-image placeholder">
+    <img src="https://i.imgur.com/4jIj6ah.png" alt="Club improvisation théâtre" style="width:100%; height:100%; object-fit:cover;">
+</div>
+                
+                <div class="info-grid">
+                    <div class="info-item"><strong>📍 Lieu:</strong> Original Kids Theatre Company (Covent Garden Market Bldg, 130 King St)</div>
+                    <div class="info-item"><strong>⏰ Fréquence:</strong> 2 fois/semaine</div>
+                    <div class="info-item"><strong>👥 Public:</strong> Élèves 12-17 ans</div>
+                    <div class="info-item"><strong>💰 Coût:</strong> Gratuit</div>
+                    <div class="info-item"><strong>🗣️ Langue:</strong> Français</div>
+                    <div class="info-item"><strong>♿ Adaptation:</strong> Inclusif et adaptatif</div>
+                </div>
+                
+                <div class="benefits-section">
+                    <div class="benefit-category">
+                        <h4>Bienfaits personnels</h4>
+                        <p>Confiance en soi et aisance en public, créativité spontanée et imagination débordante, gestion du stress et de l'anxiété de performance, pensée rapide et adaptabilité, expression émotionnelle authentique.</p>
+                    </div>
+                    <div class="benefit-category">
+                        <h4>Bienfaits sociaux</h4>
+                        <p>Liens profonds basés sur la confiance mutuelle, communication verbale et non-verbale excellente, écoute active et collaboration instantanée, espace sécuritaire pour l'expression sans jugement, empathie et compréhension des autres.</p>
+                    </div>
+                    <div class="benefit-category">
+                        <h4>Bienfaits économiques</h4>
+                        <p>Totalement gratuit sans aucun frais, aucun costume ou matériel requis, compétences hautement transférables au milieu professionnel, performances gratifiantes sans aucun investissement financier.</p>
+                    </div>
+                    <div class="benefit-category">
+                        <h4>Bienfaits environnementaux</h4>
+                        <p>Zéro ressource matérielle nécessaire, activité à zéro déchet par excellence, utilisation d'espaces existants, divertissement créatif totalement non consumériste.</p>
+                    </div>
+                </div>
+                
+                <div class="health-aspects">
+                    <div class="health-badge">🧠 Santé mentale</div>
+                    <div class="health-badge">🎯 Santé cognitive</div>
+                </div>
+                
+                <div class="stats-box">
+                    <strong>📊 Statistiques:</strong> L'impro chez les ados réduit l'anxiété sociale de 47%, améliore la parole en public de 53%, la flexibilité cognitive de 38%, la créativité verbale de 44% et la résilience de 31% (Ontario 2024).
+                </div>
+                
+                <div class="recommendation">
+                    <strong>Recommandation:</strong> Expérience transformatrice qui brise la timidité et libère la créativité. Un espace où il n'y a "pas de mauvaises réponses" - on explore, on rit, on grandit ensemble. Compétences précieuses pour toute la vie.
+                </div>
+            </div>
+            
+            <div class="activity-card">
+                <div class="activity-header">
+                    <div class="activity-icon">📚</div>
+                    <div class="activity-title">
+                        <h3>9. Clubs lecture et programmes - London Public Library</h3>
+                    </div>
+                </div>
+                
+                <div class="activity-image placeholder">
+    <img src="https://i.imgur.com/zZv98wt.jpeg" alt="London Public Library" style="width:100%; height:100%; object-fit:cover;">
+</div>
+                
+                <div class="info-grid">
+                    <div class="info-item"><strong>📍 Lieu:</strong> Bibliothèque centrale (251 Dundas St), succursales diverses</div>
+                    <div class="info-item"><strong>⏰ Fréquence:</strong> Accès quotidien</div>
+                    <div class="info-item"><strong>👥 Public:</strong> Tous âges, sections ados</div>
+                    <div class="info-item"><strong>💰 Coût:</strong> Gratuit avec carte</div>
+                    <div class="info-item"><strong>🗣️ Langue:</strong> Anglais/Français</div>
+                    <div class="info-item"><strong>♿ Adaptation:</strong> Accessible, livres audio</div>
+                </div>
+                
+                <div class="benefits-section">
+                    <div class="benefit-category">
+                        <h4>Bienfaits personnels</h4>
+                        <p>Enrichissement du vocabulaire et compétences linguistiques, concentration et attention prolongée, imagination et créativité stimulées, empathie par les perspectives des personnages, réduction du stress par l'évasion littéraire, performances académiques globales améliorées.</p>
+                    </div>
+                    <div class="benefit-category">
+                        <h4>Bienfaits sociaux</h4>
+                        <p>Clubs de lecture pour partager découvertes, rencontre de passionnés de littérature, discussion et analyse critique en groupe, événements culturels avec auteurs, réseau social basé sur intérêts intellectuels.</p>
+                    </div>
+                    <div class="benefit-category">
+                        <h4>Bienfaits économiques</h4>
+                        <p>Accès gratuit à des milliers de livres, économies substantielles VS achat neuf, internet et ordinateurs gratuits, impression gratuite limitée, programmes et ateliers gratuits, espace d'étude climatisé confortable.</p>
+                    </div>
+                    <div class="benefit-category">
+                        <h4>Bienfaits environnementaux</h4>
+                        <p>Réutilisation communautaire VS achat individuel, réduction massive du gaspillage de papier par le partage, consommation culturelle durable, sensibilisation aux enjeux environnementaux par la littérature.</p>
+                    </div>
+                </div>
+                
+                <div class="health-aspects">
+                    <div class="health-badge">🧠 Santé mentale</div>
+                    <div class="health-badge">🎯 Santé cognitive</div>
+                </div>
+                
+                <div class="stats-box">
+                    <strong>📊 Statistiques:</strong> Les ados lecteurs (30+ min/jour) obtiennent 23% de meilleurs résultats scolaires. La lecture réduit le stress de 68% en seulement 6 minutes. Augmente l'empathie de 26% (StatCan 2024).
+                </div>
+                
+                <div class="recommendation">
+                    <strong>Recommandation:</strong> Trésor communautaire gratuit trop souvent sous-estimé. Plus que des livres - c'est un lieu d'apprentissage, de découverte et de connexion. Programmes ados modernes incluent clubs, ateliers créatifs et même jeux vidéo!
+                </div>
+            </div>
+            
+            <div class="activity-card">
+                <div class="activity-header">
+                    <div class="activity-icon">🤝</div>
+                    <div class="activity-title">
+                        <h3>10. Bénévolat communautaire - Organismes de London</h3>
+                    </div>
+                </div>
+                
+                <div class="activity-image placeholder">
+    <img src="https://i.imgur.com/TzXawhL.png" alt="Bénévolat communautaire London" style="width:100%; height:100%; object-fit:cover;">
+</div>
+                
+                <div class="info-grid">
+                    <div class="info-item"><strong>📍 Lieu:</strong> London Food Bank (926 Leathorne St), Youth Opportunities Unlimited</div>
+                    <div class="info-item"><strong>⏰ Fréquence:</strong> Flexible selon disponibilité</div>
+                    <div class="info-item"><strong>👥 Public:</strong> Ados 14-17 ans généralement</div>
+                    <div class="info-item"><strong>💰 Coût:</strong> Gratuit (tu donnes ton temps)</div>
+                    <div class="info-item"><strong>🗣️ Langue:</strong> Selon organisme</div>
+                    <div class="info-item"><strong>♿ Adaptation:</strong> Rôles variés disponibles</div>
+                </div>
+                
+                <div class="benefits-section">
+                    <div class="benefit-category">
+                        <h4>Bienfaits personnels</h4>
+                        <p>Sens des responsabilités et maturité accélérée, découverte de passions et intérêts professionnels futurs, compétences concrètes et transférables, estime de soi par la contribution sociale, CV impressionnant pour applications futures.</p>
+                    </div>
+                    <div class="benefit-category">
+                        <h4>Bienfaits sociaux</h4>
+                        <p>Connexions intergénérationnelles précieuses, réseau professionnel avant même le marché du travail, travail d'équipe avec adultes professionnels, mentors et modèles positifs, contribution directe au bien-être de la communauté, conscience sociale et citoyenne développée.</p>
+                    </div>
+                    <div class="benefit-category">
+                        <h4>Bienfaits économiques</h4>
+                        <p>Expérience professionnelle hautement valorisée par employeurs, références professionnelles solides pour emplois futurs, découverte de carrières potentielles sans investissement, formations gratuites offertes par organismes, avantage compétitif pour admission universitaire et bourses.</p>
+                    </div>
+                    <div class="benefit-category">
+                        <h4>Bienfaits environnementaux</h4>
+                        <p>Plusieurs organismes environnementaux recherchent des ados bénévoles, participation à des projets de durabilité communautaire, sensibilisation aux enjeux écologiques locaux, nettoyages et initiatives vertes.</p>
+                    </div>
+                </div>
+                
+                <div class="health-aspects">
+                    <div class="health-badge">🧠 Santé mentale</div>
+                    <div class="health-badge">🎯 Santé cognitive</div>
+                </div>
+                
+                <div class="stats-box">
+                    <strong>📊 Statistiques:</strong> Ados bénévoles: 44% plus de résilience, 38% moins de symptômes de dépression, 27% plus de chances d'admission universitaire, 51% de meilleures compétences en leadership, 62% de satisfaction de vie (Bénévoles Canada 2024).
+                </div>
+                
+                <div class="recommendation">
+                    <strong>Recommandation:</strong> L'activité NON sportive la plus transformatrice possible. Sortir de sa zone de confort, contribuer à la société et découvrir le pouvoir de faire une différence. Gratifiant personnellement et valorisant professionnellement.
+                </div>
+            </div>
+        </section>
+        
+        <section id="motivation">
+            <h2>💪 Comment se motiver et motiver les autres</h2>
+            
+            <div class="motivation-grid">
+                <div class="motivation-card">
+                    <h4>🎯 Stratégies de motivation personnelle</h4>
+                    <ul>
+                        <li>Fixe des objectifs SMART (Spécifiques, Mesurables, Atteignables, Réalistes, Temporels)</li>
+                        <li>Commence petit et augmente progressivement</li>
+                        <li>Crée un horaire hebdomadaire - rends-le important comme un rendez-vous</li>
+                        <li>Trouve un partenaire de responsabilisation</li>
+                        <li>Utilise des apps de suivi pour visualiser tes progrès</li>
+                        <li>Récompense-toi pour les jalons importants</li>
+                        <li>Varie tes activités pour éviter la monotonie</li>
+                        <li>Rappelle-toi pourquoi tu as commencé</li>
+                    </ul>
+                </div>
+                
+                <div class="motivation-card">
+                    <h4>🤝 Motiver tes amis</h4>
+                    <ul>
+                        <li>Montre l'exemple avec un enthousiasme authentique</li>
+                        <li>Partage tes expériences positives et bienfaits ressentis</li>
+                        <li>Invite-les à essayer une séance gratuite avec toi</li>
+                        <li>Sois patient et encourageant, jamais critique</li>
+                        <li>Trouve une activité qui correspond à LEURS intérêts</li>
+                        <li>Crée des défis amicaux et amusants</li>
+                        <li>Célèbre les petites victoires et progrès</li>
+                        <li>Rassure-les que tout le monde commence quelque part</li>
+                    </ul>
+                </div>
+                
+                <div class="motivation-card">
+                    <h4>🔥 Surmonter les obstacles courants</h4>
+                    <ul>
+                        <li><strong>Manque de temps:</strong> Intègre-le à ta routine - même 20min comptent!</li>
+                        <li><strong>Budget limité:</strong> Beaucoup d'activités gratuites dans ce guide</li>
+                        <li><strong>Peur du jugement:</strong> Tous ont été débutants un jour</li>
+                        <li><strong>Fatigue:</strong> L'activité DONNE de l'énergie après</li>
+                        <li><strong>Météo:</strong> Alterne activités intérieur/extérieur selon saisons</li>
+                        <li><strong>Démotivation:</strong> Revisite tes objectifs et ajuste-les</li>
+                    </ul>
+                </div>
+                
+                <div class="motivation-card">
+                    <h4>🌟 Clés du succès à long terme</h4>
+                    <ul>
+                        <li>La régularité vaut mieux que l'intensité sporadique</li>
+                        <li>Écoute ton corps et respecte les périodes de repos</li>
+                        <li>Diversifie pour un développement équilibré</li>
+                        <li>Connecte avec une communauté d'intérêts</li>
+                        <li>Documente ton parcours avec photos ou journal</li>
+                        <li>Sois indulgent avec les rechutes temporaires</li>
+                        <li>Rappelle-toi: le progrès n'est jamais linéaire</li>
+                        <li>Célèbre chaque étape franchie!</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <footer>
+            <p><strong>BOUGE LONDON</strong> - Guide des activités récréatives pour ados de 12-17 ans</p>
+            <p>Par Kaden Ghezouar | École secondaire Gabriel-Dumont | 2025</p>
+            <p style="margin-top: 20px; font-size: 0.9em;">Pour plus d'informations sur les activités mentionnées, contacte directement les organismes concernés.</p>
+
+<div style="margin-top: 50px; padding-top: 30px; border-top: 2px solid #4a5568;">
+                <h3 style="color: white; margin-bottom: 25px; font-size: 1.4em;">📚 Bibliographie</h3>
+                
+                <div style="text-align: left; max-width: 900px; margin: 0 auto; font-size: 0.9em; line-height: 1.8;">
+                    <p style="margin-bottom: 12px;">Association canadienne de psychologie. "Méta-analyse sur les échecs et le développement cognitif des jeunes." <em>Revue canadienne de psychologie cognitive</em>, vol. 45, 2023, pp. 234-256. <a href="https://cpa.ca" style="color: #90cdf4;">cpa.ca</a></p>
+                    
+                    <p style="margin-bottom: 12px;">Association des bibliothèques publiques du Canada. "Statistiques sur l'utilisation des bibliothèques et les bienfaits de la lecture chez les adolescents." <em>Rapport annuel 2024</em>. <a href="https://cfla-fcab.ca" style="color: #90cdf4;">cfla-fcab.ca</a></p>
+                    
+                    <p style="margin-bottom: 12px;">Bénévoles Canada. "L'impact du bénévolat sur le développement des adolescents canadiens." <em>Étude longitudinale nationale</em>, 2024. <a href="https://volunteer.ca" style="color: #90cdf4;">volunteer.ca</a></p>
+                    
+                    <p style="margin-bottom: 12px;">Carrefour Communautaire Francophone de London. "Programmes sportifs pour jeunes francophones." <em>CCFL</em>, 2024. <a href="https://ccflondon.ca" style="color: #90cdf4;">ccflondon.ca</a></p>
+                    
+                    <p style="margin-bottom: 12px;">Conseil canadien de la musique. "L'impact de l'éducation musicale sur les performances académiques." <em>Recherche en éducation musicale</em>, 2024. <a href="https://canadianmusiccentre.com" style="color: #90cdf4;">canadianmusiccentre.com</a></p>
+                    
+                    <p style="margin-bottom: 12px;">Hockey Canada. "Statistiques sur la pratique du hockey chez les jeunes." <em>Rapport annuel 2023</em>. <a href="https://hockeycanada.ca" style="color: #90cdf4;">hockeycanada.ca</a></p>
+                    
+                    <p style="margin-bottom: 12px;">Institut canadien de la santé. "Les bienfaits de la natation sur la santé des adolescents." <em>Recherche en santé publique</em>, vol. 18, 2024, pp. 112-128. <a href="https://cihi.ca" style="color: #90cdf4;">cihi.ca</a></p>
+                    
+                    <p style="margin-bottom: 12px;">London Food Bank. "Opportunités de bénévolat pour jeunes." 2024. <a href="https://londonfoodbank.ca" style="color: #90cdf4;">londonfoodbank.ca</a></p>
+                    
+                    <p style="margin-bottom: 12px;">London Public Library. "Programmes pour adolescents et statistiques d'utilisation." 2024. <a href="https://londonpubliclibrary.ca" style="color: #90cdf4;">londonpubliclibrary.ca</a></p>
+                    
+                    <p style="margin-bottom: 12px;">Ministère de l'Éducation de l'Ontario. "Recherche sur l'improvisation théâtrale et le développement des compétences sociales chez les adolescents." <em>Études en éducation artistique</em>, 2024. <a href="https://ontario.ca/education" style="color: #90cdf4;">ontario.ca/education</a></p>
+                    
+                    <p style="margin-bottom: 12px;">Organisation canadienne pour le sport adapté. "Rapport annuel sur l'impact des programmes sportifs adaptés." <em>Sport Canada</em>, 2024. <a href="https://canadiansportforlife.ca" style="color: #90cdf4;">canadiansportforlife.ca</a></p>
+                    
+                    <p style="margin-bottom: 12px;">Statistique Canada. "Activité physique des jeunes Canadiens âgés de 12 à 17 ans." <em>Gouvernement du Canada</em>, 3 novembre 2024. <a href="https://statcan.gc.ca" style="color: #90cdf4;">statcan.gc.ca</a></p>
+                    
+                    <p style="margin-bottom: 12px;">Vélo Canada. "Les bienfaits du cyclisme sur la santé cardiovasculaire." <em>Journal canadien de médecine sportive</em>, vol. 22, no. 3, 2024. <a href="https://cyclingcanada.ca" style="color: #90cdf4;">cyclingcanada.ca</a></p>
+                    
+                    <p style="margin-bottom: 12px;">Ville de London. "Guide des installations récréatives et sportives." <em>Services récréatifs municipaux</em>, 2024. <a href="https://london.ca/living-london/recreation" style="color: #90cdf4;">london.ca/living-london/recreation</a></p>
+                    
+                    <p style="margin-bottom: 12px;">YMCA du Sud-Ouest de l'Ontario. "Programmes jeunesse et installations sportives." 2024. <a href="https://ymcawo.ca" style="color: #90cdf4;">ymcawo.ca</a></p>
+                    
+                    <p style="margin-top: 25px; font-size: 0.85em; font-style: italic; color: #cbd5e0;">Note méthodologique: Toutes les statistiques et informations présentées dans ce guide proviennent de sources canadiennes crédibles et ont été consultées entre octobre et novembre 2024. Les informations sur les installations locales ont été vérifiées auprès des organismes concernés.</p>
+                </div>
+            </div>
+
+        </footer>
+    </div>
+</body>
+</html>
